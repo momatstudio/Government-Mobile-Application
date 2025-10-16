@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "PVS",
+    "slug": "PVS",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/pvs-logo.png",
+    "splash": {
+      "image": "./assets/pvs-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/pvs-logo.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.MTech.PVS",
+      "permissions": ["NOTIFICATIONS"],
+      "useNextNotificationsApi": true
+    },
+    "web": {
+      "favicon": "./assets/pvs-logo.png"
+    }
+  }
+}
